@@ -12,6 +12,7 @@ SupremeChat is a comprehensive Minecraft server chat plugin that consolidates mu
 - **[Installation Guide](Installation)** - How to install and set up SupremeChat
 - **[Configuration](Configuration)** - Complete configuration guide
 - **[Commands & Permissions](Commands-and-Permissions)** - All commands and permissions
+- **[Placeholders](Placeholders)** - All available placeholders (50+)
 
 ### Features
 - **[ChatHead System](ChatHead-System)** - Player head display in chat
